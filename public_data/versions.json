@@ -70,9 +70,9 @@
         "version_int": 8
     },
     "trips.txt": {
-        "hash": "0ceb8858a1f283bc21eb88708d47f94615d2d6fc",
-        "last_modified": "2026-11-28T04:57:29+00:00",
-        "version_int": 86
+        "hash": "e3be96626848119d9aff0ab83e27410c57f86675",
+        "last_modified": "2026-11-29T03:55:55+00:00",
+        "version_int": 87
     },
     "trips_booking.txt": {
         "hash": "79ee01a2240542bef77d097069369d4324cfdab2",
@@ -89,10 +89,10 @@
         "last_modified": "2026-11-20T04:17:30+00:00",
         "version_int": 5
     },
-    "zip_version": 19,
+    "zip_version": 20,
     "blocks.txt": {
-        "hash": "48ee2d56b3c3e26c511a8620de1e95cebb6788c9",
-        "last_modified": "2026-11-28T04:57:29+00:00",
-        "version_int": 11
+        "hash": "ad6374efcd48bc57b517b8f13ae3f25042187337",
+        "last_modified": "2026-11-29T03:55:55+00:00",
+        "version_int": 12
     }
 }
