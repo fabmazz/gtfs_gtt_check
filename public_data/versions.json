@@ -10,9 +10,9 @@
         "version_int": 89
     },
     "calendar_dates.txt": {
-        "hash": "7a8a0361aa817f2aa119f1cdfa019e248df1d089",
-        "last_modified": "2026-12-02T18:29:51+00:00",
-        "version_int": 92
+        "hash": "b882880531170d115aa82a89dfa3b1f61e44fd3f",
+        "last_modified": "2026-12-03T22:17:55+00:00",
+        "version_int": 93
     },
     "fare_attributes.txt": {
         "hash": "c3afd55425e7447b13f7f088f44c6bb8a6113ffa",
@@ -25,9 +25,9 @@
         "version_int": 1
     },
     "feed_info.txt": {
-        "hash": "ca81922c790d2b8c459ace2cd0b315b2571041ee",
-        "last_modified": "2026-12-02T18:29:51+00:00",
-        "version_int": 94
+        "hash": "61e383f779a2777ae5700609ef8a178ad3676f8a",
+        "last_modified": "2026-12-03T22:17:55+00:00",
+        "version_int": 95
     },
     "routes.txt": {
         "hash": "57d8c7fa70e457556d1e64f425c93c511ee2ad8f",
@@ -89,7 +89,7 @@
         "last_modified": "2026-11-20T04:17:30+00:00",
         "version_int": 5
     },
-    "zip_version": 22,
+    "zip_version": 23,
     "blocks.txt": {
         "hash": "caaa7db99ed48bf8cd9724c2d7d6caafc6282ca8",
         "last_modified": "2026-12-02T18:29:53+00:00",
