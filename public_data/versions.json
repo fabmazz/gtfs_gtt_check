@@ -25,9 +25,9 @@
         "version_int": 1
     },
     "feed_info.txt": {
-        "hash": "639fedeb4d6ef62013a9d4be37c971de57de3177",
-        "last_modified": "2026-12-08T08:35:05+00:00",
-        "version_int": 98
+        "hash": "8bc7589ce31829ae30afc9c4fc3b1688e2c2c6f4",
+        "last_modified": "2026-12-09T07:56:44+00:00",
+        "version_int": 99
     },
     "routes.txt": {
         "hash": "70afbbb5db41ebccd15e34aaf67a17a52df79816",
@@ -89,7 +89,7 @@
         "last_modified": "2026-11-20T04:17:30+00:00",
         "version_int": 5
     },
-    "zip_version": 26,
+    "zip_version": 27,
     "blocks.txt": {
         "hash": "34cf3e7eab131f63adfd1ab633cd4f89f3deb0f9",
         "last_modified": "2026-12-05T04:43:38+00:00",
