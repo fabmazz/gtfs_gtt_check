@@ -5,14 +5,14 @@
         "version_int": 1
     },
     "calendar.txt": {
-        "hash": "30bb4501fdc17ad56175553a66df28c2b3f1d272",
-        "last_modified": "2026-12-18T02:44:07+00:00",
-        "version_int": 96
+        "hash": "f9aa61352efa69f41e88aadc8e001564497cdcbb",
+        "last_modified": "2026-12-22T04:13:23+00:00",
+        "version_int": 97
     },
     "calendar_dates.txt": {
-        "hash": "dd528cb31b4d128b7504e9f5f1e6c1490cd649dd",
-        "last_modified": "2026-12-21T02:39:54+00:00",
-        "version_int": 104
+        "hash": "b02ed1bb61e6b041a63a3b3756fc3ffe03b80cd1",
+        "last_modified": "2026-12-22T04:13:23+00:00",
+        "version_int": 105
     },
     "fare_attributes.txt": {
         "hash": "c3afd55425e7447b13f7f088f44c6bb8a6113ffa",
@@ -25,19 +25,19 @@
         "version_int": 1
     },
     "feed_info.txt": {
-        "hash": "a4a11c8c1ffbf2f46ad2e9f58e77312658db4f98",
-        "last_modified": "2026-12-21T02:39:54+00:00",
-        "version_int": 109
+        "hash": "eba815a6d6bdfc7d678a34527af387bb1d8db93a",
+        "last_modified": "2026-12-22T04:13:23+00:00",
+        "version_int": 110
     },
     "routes.txt": {
-        "hash": "b1256fe9004fc688cb7390ad06bbf365ca09bfe8",
-        "last_modified": "2026-12-17T03:32:14+00:00",
-        "version_int": 39
+        "hash": "0edd57674ab2b76619b6eb1628db73ff36f40a44",
+        "last_modified": "2026-12-22T04:13:23+00:00",
+        "version_int": 40
     },
     "shapes.txt": {
-        "hash": "8b906c39efeb78e5de84699060f061b57d9a13fb",
-        "last_modified": "2026-12-18T02:44:07+00:00",
-        "version_int": 89
+        "hash": "e42dffca2dec3ef66322be5b7d78401c83391a47",
+        "last_modified": "2026-12-22T04:13:23+00:00",
+        "version_int": 90
     },
     "stops.txt": {
         "hash": "191f3a240c7718895588a1941c9018e207b9be25",
@@ -45,24 +45,24 @@
         "version_int": 69
     },
     "stop_attributes.txt": {
-        "hash": "a2796439195815f3cae34a6b7eef094823af4bf9",
-        "last_modified": "2026-12-15T17:02:12+00:00",
-        "version_int": 22
+        "hash": "eea1bde0cb6d62c57bbfc9405d05545a3073bb62",
+        "last_modified": "2026-12-22T04:13:23+00:00",
+        "version_int": 23
     },
     "stop_times.txt": {
-        "hash": "a3a66160a958d2123be45fb749975af23ab75a9d",
-        "last_modified": "2026-12-18T02:44:07+00:00",
-        "version_int": 96
+        "hash": "569d3795ad259cff8468280a355dfc045bd96803",
+        "last_modified": "2026-12-22T04:13:23+00:00",
+        "version_int": 97
     },
     "timetables.txt": {
-        "hash": "b3ff71fafc59fa25184334569916cadf9f4d9a99",
-        "last_modified": "2026-12-18T02:44:09+00:00",
-        "version_int": 95
+        "hash": "7dcd9e0a9843e038511ed97afa768d88c88ec931",
+        "last_modified": "2026-12-22T04:13:25+00:00",
+        "version_int": 96
     },
     "timetable_pages.txt": {
-        "hash": "4c39e3138190b933db116082a93fededfecd7dce",
-        "last_modified": "2026-12-17T03:32:17+00:00",
-        "version_int": 38
+        "hash": "85451096cbcb90609990330d88491ca5e9098287",
+        "last_modified": "2026-12-22T04:13:25+00:00",
+        "version_int": 39
     },
     "timetable_stop_order.txt": {
         "hash": "258327445a375c1941acaa2f3917e6679d6e4539",
@@ -70,9 +70,9 @@
         "version_int": 8
     },
     "trips.txt": {
-        "hash": "dfe56b77df7471930bbb918dd06c0ca5b93883a2",
-        "last_modified": "2026-12-18T02:44:09+00:00",
-        "version_int": 96
+        "hash": "a075545350a7038cbf4377e6c4c45c5e1f13bee3",
+        "last_modified": "2026-12-22T04:13:25+00:00",
+        "version_int": 97
     },
     "trips_booking.txt": {
         "hash": "79ee01a2240542bef77d097069369d4324cfdab2",
@@ -89,10 +89,10 @@
         "last_modified": "2026-11-20T04:17:30+00:00",
         "version_int": 5
     },
-    "zip_version": 37,
+    "zip_version": 38,
     "blocks.txt": {
-        "hash": "7f407f3cf96cda3ce1482015fedb79087229bed7",
-        "last_modified": "2026-12-18T02:44:09+00:00",
-        "version_int": 21
+        "hash": "86bb9ca598d91c212c0643e55687942e7b399845",
+        "last_modified": "2026-12-22T04:13:25+00:00",
+        "version_int": 22
     }
 }
