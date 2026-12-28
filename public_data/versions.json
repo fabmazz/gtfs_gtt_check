@@ -10,9 +10,9 @@
         "version_int": 99
     },
     "calendar_dates.txt": {
-        "hash": "b02640b74b2363f4bfa2a96fd15ecbed5b48c659",
-        "last_modified": "2026-12-27T02:51:11+00:00",
-        "version_int": 110
+        "hash": "617cd44034e21e947afe18e107a7873b384b360f",
+        "last_modified": "2026-12-28T03:18:21+00:00",
+        "version_int": 111
     },
     "fare_attributes.txt": {
         "hash": "c3afd55425e7447b13f7f088f44c6bb8a6113ffa",
@@ -25,9 +25,9 @@
         "version_int": 1
     },
     "feed_info.txt": {
-        "hash": "ccd39b160539a249e010c1dce8d5f2c763d01427",
-        "last_modified": "2026-12-27T02:51:11+00:00",
-        "version_int": 115
+        "hash": "607f13ba16eaf9f6e52dadf68d661cb271fcf58d",
+        "last_modified": "2026-12-28T03:18:21+00:00",
+        "version_int": 116
     },
     "routes.txt": {
         "hash": "0edd57674ab2b76619b6eb1628db73ff36f40a44",
@@ -70,9 +70,9 @@
         "version_int": 8
     },
     "trips.txt": {
-        "hash": "e7465a7ea92d7954df1568c2f3c18ba41dfa062c",
-        "last_modified": "2026-12-27T02:51:14+00:00",
-        "version_int": 101
+        "hash": "12b62f18f56996f9d71afb42f2598d7001c03552",
+        "last_modified": "2026-12-28T03:18:23+00:00",
+        "version_int": 102
     },
     "trips_booking.txt": {
         "hash": "79ee01a2240542bef77d097069369d4324cfdab2",
@@ -89,10 +89,10 @@
         "last_modified": "2026-11-20T04:17:30+00:00",
         "version_int": 5
     },
-    "zip_version": 43,
+    "zip_version": 44,
     "blocks.txt": {
-        "hash": "7c20b865b30e5af71bdb944c861c8e104fce0a72",
-        "last_modified": "2026-12-27T02:51:14+00:00",
-        "version_int": 26
+        "hash": "43dd1092e7e200f925288ea4abf02b260b9fa789",
+        "last_modified": "2026-12-28T03:18:23+00:00",
+        "version_int": 27
     }
 }
